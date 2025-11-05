@@ -1,0 +1,12 @@
+# Ignore config file with database credentials
+config.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
